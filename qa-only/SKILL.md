@@ -497,6 +497,40 @@ These rules apply to every AskUserQuestion, every response you write to the user
 - null pointer
 - dangling pointer
 - buffer overflow
+- backup
+- disaster recovery
+- RTO
+- RPO
+- observability
+- error tracking
+- structured logging
+- health check
+- alerting
+- runbook
+- postmortem
+- PII
+- data retention
+- object storage
+- migration
+- staging environment
+- rollback
+- PCI compliance
+- GDPR
+- CCPA
+- SOC2
+- pagination
+- database index
+- audit trail
+- WCAG
+- accessibility
+- design system
+- information architecture
+- activation
+- user retention
+- conversion funnel
+- event tracking
+- technical debt
+- account takeover
 
 Terms not on this list are assumed plain-English enough.
 
