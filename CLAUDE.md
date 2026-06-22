@@ -101,6 +101,10 @@ gstack/
 ├── office-hours/    # /office-hours skill (YC Office Hours — startup diagnostic + builder brainstorm)
 ├── investigate/     # /investigate skill (systematic root-cause debugging)
 ├── retro/           # Retrospective skill (includes /retro global cross-project mode)
+├── roadmap/         # /roadmap skill (Inbox → triage → execute; product/PM layer above TODOS.md)
+├── handoff/         # /handoff skill (context continuity: grounded HANDOFF.md + quick/restore/list)
+├── context-save/    # DEPRECATED alias → /handoff (kept so /context-save still resolves)
+├── context-restore/ # DEPRECATED alias → /handoff restore
 ├── bin/             # CLI utilities (gstack-repo-mode, gstack-slug, gstack-config, etc.)
 ├── document-release/ # /document-release skill (post-ship doc updates)
 ├── cso/             # /cso skill (OWASP Top 10 + STRIDE security audit)
